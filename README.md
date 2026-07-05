@@ -1,0 +1,1 @@
+An in progress fix for a private Minecraft server with player mod syncing issues.
